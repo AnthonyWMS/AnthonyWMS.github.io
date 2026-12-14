@@ -1,0 +1,232 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>一眼几筒？ · 分组与模板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163e37;background:#f7f6f0;font:16px/1.65 'PingFang SC','Microsoft YaHei',system-ui,sans-serif}button{font:inherit;font-weight:600;background:none;color:inherit;border:0;cursor:pointer;padding:11px 17px;border-radius:12px;touch-action:manipulation}button:hover{background:#e0ece6}button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #d59663}button:disabled{opacity:.46;cursor:default}.cta{background:#155b4c;color:white;padding:14px 30px;box-shadow:0 4px 0 #093f34}.cta:hover{background:#206e5d}.row,header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,main{width:min(1100px,91%);margin:auto}header{height:80px;border-bottom:1px solid #d8dfd8;justify-content:space-between}header b{display:flex;align-items:center;gap:12px;letter-spacing:.05em}header i{font:700 22px Georgia,serif;display:grid;place-items:center;width:34px;height:40px;background:#185747;color:#fcd9ab;border-radius:7px;box-shadow:0 3px #a7bcb0}h1,h2,h3{font-family:'Songti SC',SimSun,'Noto Serif CJK SC',serif;line-height:1.26;margin:16px 0}h1{font-size:clamp(48px,6.3vw,82px);letter-spacing:-.045em}h2{font-size:clamp(31px,4vw,46px)}h3{font-size:23px}p{color:#4d665e;margin:12px 0 22px}small,.small{font-size:14px;color:#60776d}.k{color:#9e4e29;font-size:14px;letter-spacing:.12em;font-weight:700}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin:5vh auto}.art{height:clamp(440px,65vh,600px);background:radial-gradient(ellipse at 30% 20%,#438a78,#0b443a 85%);position:relative;overflow:hidden;border-radius:26px;color:#f5e6ce;display:grid;place-items:center}.art:before,.art:after{content:'';position:absolute;border:1px solid #ebd3aa55;inset:23% -30%;transform:rotate(-35deg);border-radius:50%}.art:after{inset:18% -35%}.art small{color:#eee6d3;position:absolute;bottom:7%;letter-spacing:.18em}.fan{position:relative;width:200px;height:280px;z-index:2}.fan .card{position:absolute;inset:0;width:100%;height:100%;box-shadow:0 7px #d6cbb3,0 16px #135448,0 29px 35px #002a2470;background:linear-gradient(120deg,#fffef9,#eee7d8);border:none}.fan .card:nth-child(1){transform:translate(-45%,-9%) rotate(-23deg)}.fan .card:nth-child(2){transform:translate(45%,-9%) rotate(23deg)}.fan .card:nth-child(3){transform:translateY(9%)}.card{width:min(245px,57vw,32vh);aspect-ratio:5/7;position:relative;background:#fffdf5;border:2px solid #52655c;border-radius:8% / 6%}.dot{width:13%;aspect-ratio:1;background:#16614e;position:absolute;border-radius:50%;transform:translate(-50%,-50%)}.red{background:#bc4230}.fan .dot{width:17%;box-shadow:inset 0 2px 3px #0003}.fan .dot:after{content:'';position:absolute;inset:20%;border:2px solid ivory;border-radius:50%}.modes{display:flex;gap:8px;margin:24px 0 14px}.modes button{flex:1;text-align:left;border:1px solid #cbd6cc;padding:12px 16px}.modes small{display:block;font-weight:400}.modes .sel{background:#e3eee7;border-color:#1d6957;box-shadow:inset 0 0 0 1px #1d6957}.steps{display:flex;align-items:center;gap:6px;font-size:14px;margin:16px 0 25px;flex-wrap:wrap}.steps i{font-style:normal;color:#a56842}.foot{border-top:1px solid #d5dcd4;padding:18px 0 32px}summary{cursor:pointer;font-weight:600}details p{max-width:850px}.narrow{max-width:750px;margin:6vh auto}.panel{border-top:1px solid #ccd8ce;padding:18px 0;margin:18px 0}.narrow li{margin:10px 0}.track{height:6px;background:#d5e2d8;border-radius:5px;overflow:hidden;margin-top:12px}.track div{height:100%;background:#20705b}.push{margin-left:auto}.play{height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;padding:2vh 0 max(3vh,env(safe-area-inset-bottom));max-width:650px;margin:auto;user-select:none}.field{display:grid;place-items:center;position:relative}.cross{font:400 48px Arial;color:#233932}.mask{background:repeating-conic-gradient(#1b5d4c 0 12.5%,#e8ded1 0 25%,#974331 0 37.5%,#e8ded1 0 50%) 0 0/24px 24px}.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.keys button{font:600 36px Georgia;height:clamp(56px,11vh,94px);padding:0}.hint{text-align:center;font-weight:bold;margin:0 0 12px}.bad{color:#a04126}.center{text-align:center}.data{display:flex;justify-content:space-between;gap:10px;margin:26px 0}.data b{display:block;font:600 clamp(25px,4vw,43px) Georgia}.data small{display:block}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:12px 6px;border-bottom:1px solid #dce2db;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:14px;color:#4a655c}.scroll{overflow:auto}.tabs{display:flex;gap:12px;margin:18px 0}.tabs button{border:1px solid #aec3b6}.tabs .sel{color:white;background:#175544}.notice{padding:16px 18px;background:#e6efe8;border-left:4px solid #216b58;margin:18px 0}#saveNote{font-size:13px}.art,.card{-webkit-user-select:none}.play button{touch-action:manipulation}
+@media(max-width:760px){header{height:58px}header i{width:26px;height:31px;font-size:17px}header b{font-size:14px}header button{padding:7px;font-size:14px}.hero{display:flex;flex-direction:column-reverse;gap:22px;margin:20px auto;align-items:stretch}.art{height:clamp(145px,24vh,210px);border-radius:18px}.fan{position:absolute;transform:scale(.43)}.art small{display:none}h1{font-size:48px;margin:6px 0}p{font-size:15px;margin:8px 0 12px}.modes{margin:15px 0 10px}.modes button{padding:11px}.modes small{font-size:12px}.steps{gap:5px;font-size:13px;margin:13px 0 19px}.cta{padding:12px 19px}.narrow{margin:26px auto}.keys{gap:8px}.row{gap:6px}.play .row{font-size:14px}.play .row button{padding:8px}.data small,td,th{font-size:13px}.play .card{width:min(55vw,31vh)}.narrow li{font-size:15px}.panel{margin:12px 0;padding:12px 0}}
+[hidden]{display:none!important}
+
+.card:not(.mask){background:linear-gradient(120deg,#fffef9,#f8f6eb);border-color:#30483f;box-shadow:0 4px #dad5c3,0 8px #1d5549,0 13px 18px #153e3720}
+.card .dot,.fan .card .dot{width:19%;background:radial-gradient(circle,currentColor 0 11%,#fffdf5 12% 18%,currentColor 19% 37%,#fffdf5 38% 46%,currentColor 47% 68%,transparent 69%);box-shadow:0 1px 2px #0002}
+.fan .dot:after{display:none}.fan .card:not(.mask){box-shadow:0 7px #d6cbb3,0 16px #135448,0 29px 35px #002a2470}
+.samples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:610px;text-align:center;margin:16px 0 25px}.samples .card{width:95%;margin:0 auto 17px;border-width:1px}.samples small{display:block}.sampletab{display:flex;gap:6px;margin:10px 0}.sampletab button{font-size:14px;padding:8px 12px}.sampletab .sel{background:#195848;color:white}
+#speed{display:flex;margin:10px 0 22px;gap:6px;border-radius:14px;padding:5px;background:#e7ece4}#speed button{flex:1;padding:10px 5px;font-size:15px}#speed .sel{background:white;box-shadow:0 2px 6px #143f3520}.tally{font-size:15px;color:#995023}.quickHint{min-height:28px}.play .cover{display:grid;place-items:center;background:#19594c;color:#fae4b9;font:700 54px Georgia;border:6px double #c5d6c2;box-shadow:0 4px #15423b}.play .cover:after{content:"?"}.resultcards{display:flex;justify-content:space-around;gap:12px;text-align:center}.resultcards .card{width:clamp(72px,19vw,107px);margin:0 auto 16px}.resultcards strong{display:block}.resultcards small{font-size:13px}.fact{font-size:15px;color:#547068;margin:10px 0 22px}.mini{font-size:14px}.kpi{font-variant-numeric:tabular-nums}.correct{color:#14614f}.actions{margin-top:24px}.streak{font-size:15px;font-weight:700}.modes button{min-width:0}
+</style></head><body>
+<header id="header"><b><i>筒</i>分组与模板</b><button id="top">实验说明</button></header>
+<main id="app"></main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s),app=$('app'),KEY='tong.mahjong.v4',kind=['标准版','改位置','改分组'],groups=['训练牌','对照牌'],names=['前测','初次练习','测试一','扩展练习','测试二'];
+let S=null,choice=0,run=0,timer=0,raf=0,phase='',question,shown,masked,fixLen,blank,canSave=true,tab=0,demo=false,held=new Set();
+try{S=JSON.parse(localStorage.getItem(KEY));if(S?.v!==3)S=null;choice=S?.mode||0}catch{canSave=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{canSave=false}}
+function stop(){run++;clearTimeout(timer);cancelAnimationFrame(raf);phase='';demo=false}
+function screen(content,play=false){$('header').hidden=play;app.innerHTML=content;window.scrollTo(0,0)}
+function btn(id,fn){$(id).onclick=fn}
+const rand=(a,b)=>Math.round(a+(b-a)*Math.random())
+function mix(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// 点位以牌宽、牌高的百分比表示。每组内部的点依次排列。
+const patterns=[
+[ [[30,19],[30,50],[30,81],[70,19],[70,50],[70,81]],
+[[32,59],[32,82],[68,59],[68,82],[20,16],[50,25],[80,34]],
+[[25,18],[25,39],[25,61],[25,82],[75,18],[75,39],[75,61],[75,82]],
+[[20,20],[50,20],[80,20],[20,50],[50,50],[80,50],[20,80],[50,80],[80,80]] ],
+[ [[21,20],[50,31],[79,20],[21,80],[50,69],[79,80]],
+[[22,18],[78,18],[35,40],[65,40],[20,69],[50,83],[80,69]],
+[[20,20],[50,14],[80,20],[50,37],[20,80],[50,86],[80,80],[50,63]],
+[[18,15],[44,20],[70,15],[30,50],[56,45],[82,50],[18,85],[44,80],[70,85]] ]
+]
+const shifts={
+ 6:[[-5,3],[6,-3],[-4,-4],[4,-3],[-5,4],[5,-1]],
+ 7:[[-6,-5],[5,2],[7,3],[-4,5],[4,5],[-3,-8],[-4,4]],
+ 8:[[4,-3],[-4,4],[4,1],[-5,-1],[4,3],[-5,-3],[4,-3],[-6,3]],
+ 9:[[-5,5],[2,-4],[4,2],[3,-5],[-3,6],[2,-3],[-3,4],[5,-4],[-2,5]]
+}
+const ctrlShift=[[3,-5],[-1,4],[-4,-4],[-3,2],[5,-4],[1,4],[2,-3],[-3,4],[3,-4]]
+function points(n,g,v){
+ const base=patterns[g][n-6],boundary=n===6||n===9?3:4
+ return base.map(([x,y],i)=>{
+ let color=n===9?Math.floor(i/3):+(i>=boundary)
+ if(v===2){
+  if(n===8&&g===0)color=[0,0,0,1,0,0,1,1][i]
+  else if(i===boundary)color=0
+ }
+ if(v===1){const [dx,dy]=(g?ctrlShift:shifts[n])[i];x+=dx;y+=dy}
+ return [x,y,color]
+ })
+}
+function card(n,g=0,v=0,decoration=false){
+ const red='#b42923',green='#126542',black='#212c32'
+ const ink=({6:[red,green],7:[red,green],8:[red,black],9:[green,red,black]})[n]
+ return '<div class="card" aria-hidden="true">'+points(n,g,v).map(([x,y,c])=>'<i class="dot" style="left:'+x+'%;top:'+y+'%;color:'+ink[c]+'"></i>').join('')+'</div>'
+}
+function experiments(){
+ stop();$('top').textContent='返回小游戏';btn('top',home)
+ screen('<div class="hero"><div><div class="k">发展认知神经科学　/　实验模式</div><h1>一眼几筒？</h1><p>同一张牌只闪现 250 毫秒。练熟以后，换掉颜色分组和挪动点的位置，哪一种会让你认得更慢？</p><div class="modes"><button id="short">缩短实验<small>72 次 · 约 3 分钟</small></button><button id="long">完整练习量<small>1,400 次 · 可分段</small></button></div><div id="explain" class="small"></div><div class="steps">前测 <i>→</i> 练习 <i>→</i> 测试一 <i>→</i> 再练习 <i>→</i> 测试二</div><div class="row"><button class="cta" id="begin">开始体验</button><button id="try">先试一张</button></div><div id="resume"></div></div><div class="art"><div class="fan">'+card(6,0,0,true)+card(9,0,0,true)+card(8,0,0,true)+'</div><small>注视　·　辨认　·　作答</small></div></div><details id="info" class="foot"><summary>实验说明与计时规则</summary><p>请看屏幕中央的十字。十字出现 400–600 毫秒，随后点阵闪现 250 毫秒，再由花纹遮住。花纹出现后，按数字键 6、7、8、9 或点击对应按钮，选择刚才看到的总点数。花纹会持续到你作答。两题间隔 800–1,200 毫秒。</p><p>每套牌有 6、7、8、9 四种数量。六筒按实验要求左右各三个同色点。七筒上方斜排三点，下方四点排成正方形。八筒分左右两列，九筒分上中下三行。训练牌的标准分组依次是 3+3、4+3、4+4、3+3+3。改位置时只移动点，改分组时只换颜色。八筒的颜色分组会从 4+4 变为 5+3。对照牌采用另一套点位，仅在测验中出现，不参加练习。</p><details><summary>查看四张训练牌和改动示例（建议体验后查看）</summary><div class="sampletab"><button id="v0">标准版</button><button id="v1">改位置</button><button id="v2">改分组</button></div><div class="samples" id="samples"></div></details><p>前测只测对照牌。两次正式测验分别混合训练牌和对照牌，每种构型各测三个版本。缩短版每种版本各出现 1 次，完整版各 10 次。练习仅用标准训练牌，并给出正误反馈。完整练习量模式按流程图安排，扩展练习分四段，可中途退出续做。</p><p>反应时从牌出现开始，到掩蔽后有效按键或触屏为止。只用正确试次计算平均反应时。浏览器会受屏幕刷新、操作方式影响。本页面不记录脑电，不做个体能力诊断。进度只存于当前浏览器，开始新一轮会替换旧记录。</p></details>')
+ function preview(v){
+ for(let j=0;j<3;j++)$('v'+j).className=v===j?'sel':''
+ $('samples').innerHTML=[6,7,8,9].map((n,i)=>'<div>'+card(n,0,v)+['六筒','七筒','八筒','九筒'][i]+'<small>'+(v===2?['4＋2','5＋2','5＋3','4＋2＋3']:['3＋3','4＋3','4＋4','3＋3＋3'])[i]+'</small></div>').join('')
+ }
+ for(let j=0;j<3;j++)btn('v'+j,()=>preview(j));preview(0)
+ function select(m){choice=m;$('short').className=m?'':'sel';$('long').className=m?'sel':'';$('explain').textContent=m?'每种训练牌先练 30 次，再练 170 次。共 600 次测验、800 次练习，建议分两次完成。':'每种训练牌先练 1 次，再练 2 次。保留三个版本和对照牌，适合快速体验。'}
+ select(choice);btn('short',()=>select(0));btn('long',()=>select(1))
+ btn('begin',()=>{if(S&&!confirm('开始新一轮会替换本机上一轮进度和结果，确定继续吗？'))return;S={mode:choice,v:3,b:0,i:0,blocks:plan(choice),log:[],notice:null};save();gate()})
+ btn('try',()=>play(true))
+ if(S){$('resume').innerHTML='<p class="small">上次'+(S.mode?'完整练习量':'缩短实验')+' · '+S.log.length+' / '+(S.mode?1400:72)+' 次　<button id="resumeBtn">'+(S.b===S.blocks.length?'查看结果':'继续上次')+'</button></p>';btn('resumeBtn',gate)}
+}
+function plan(m){
+ let blocks=[]
+ function test(s){let a=[];for(let rep=0;rep<(m?10:1);rep++){let batch=[];for(let g of s?[0,1]:[1])for(let n=6;n<=9;n++)for(let v=0;v<3;v++)batch.push({n,g,v});a.push(...mix(batch))}blocks.push({s,a})}
+ function practice(s,num,part=0){let a=[];for(let i=0;i<num;i++)a.push(...mix([6,7,8,9].map(n=>({n,g:0,v:0}))));blocks.push({s,a,part})}
+ test(0);practice(1,m?30:1);test(2);if(m)[43,42,43,42].forEach((x,i)=>practice(3,x,i+1));else practice(3,2);test(4);return blocks
+}
+function page(html){stop();$('top').textContent='返回首页';btn('top',home);screen('<div class="narrow">'+html+'</div>')}
+function gate(){
+ if(S.b===S.blocks.length)return S.notice===null?ask():report()
+ let {s,a,part}=S.blocks[S.b],train=s%2,prior=S.log.filter(x=>x.b===S.b-1),rest=s===3&&S.mode&&part===1
+ page('<div class="k">阶段 '+(s+1)+' / 5　·　'+(S.mode?'完整练习量':'缩短实验')+'</div><h2>'+names[s]+(part?'　'+part+' / 4':'')+'</h2><p>'+(s===0?'先测一组没有参加练习的牌，作为起点。':train?'这轮只出现标准训练牌。每次作答后会告诉你正确答案。':'这轮会混合训练牌和对照牌。只判断点的总数，不用判断颜色。')+'</p>'+(rest?'<div class="notice">第一部分已完成。建议休息 5 分钟，或下次从这里继续。</div>':'')+'<div class="panel"><b>本段还剩 '+(a.length-S.i)+' 次　·　'+(train?'逐题反馈':'无正误提示')+'</b><p>盯住十字，记住闪过的点数。<strong>出现花纹后</strong>，按 6–9 或点屏幕作答。尽量又快又准。</p><div class="track"><div style="width:'+S.log.length/(S.mode?14:.72)+'%"></div></div><small>总进度 '+S.log.length+' / '+(S.mode?1400:72)+'</small></div><div class="row"><button class="cta" id="go">'+(S.i?'继续':'开始')+names[s]+'</button><button id="back">稍后再做</button></div><p id="saveNote">'+(canSave?'进度自动保存在本机。':'浏览器不允许本地保存，请在当前窗口完成。')+'</p>')
+ btn('go',()=>play(false));btn('back',experiments)
+}
+function after(f,t){const id=run;timer=setTimeout(()=>{if(id===run)f()},t)}
+function paint(f){const id=run;raf=requestAnimationFrame(()=>{if(id===run)f(performance.now())})}
+function play(isDemo){
+ stop();demo=isDemo
+ screen('<div class="play"><div><div class="row"><b id="stage"></b><span id="num" class="push"></span><button id="pause">'+(demo?'退出':'暂停')+'</button></div><div class="track"><div id="prog"></div></div></div><div class="field" id="field"></div><div><div class="hint" id="hint" aria-live="polite"></div><div class="keys">'+[6,7,8,9].map(n=>'<button class="cta" disabled>'+n+'</button>').join('')+'</div></div></div>',true)
+ btn('pause',pause)
+ for(let b of document.querySelectorAll('.keys button')){b.onpointerdown=e=>{if(e.isPrimary&&e.button===0){e.preventDefault();answer(+b.textContent)}};b.onclick=e=>{if(e.detail===0)answer(+b.textContent)}}
+ phase='ready';$('stage').textContent=demo?'试一张':names[S.blocks[S.b].s];$('hint').textContent='花纹出现后，再选点数';$('field').innerHTML='<h3>准备好了吗？</h3>';after(next,1000)
+}
+function lock(on){for(let b of document.querySelectorAll('.keys button'))b.disabled=on}
+function next(){
+ const block=demo?null:S.blocks[S.b]
+ question=demo?{n:rand(6,9),g:0,v:0}:block.a[S.i]
+ $('num').textContent=demo?'不计成绩':(S.i+1)+' / '+block.a.length
+ $('prog').style.width=(demo?100:S.i/block.a.length*100)+'%'
+ $('hint').className='hint';$('hint').textContent='注视中央';lock(true)
+ fixLen=rand(400,600);phase='fix';$('field').innerHTML='<div class="cross">+</div>'
+ const html=card(question.n,question.g,question.v)
+ after(()=>paint(now=>{phase='flash';$('field').innerHTML=html;$('hint').textContent='记住点数';shown=now
+ function check(t){if(t-shown<248)return paint(check);$('field').innerHTML='<div class="card mask"></div>';$('hint').textContent='刚才有几个点？';lock(false);masked=t;phase='answer'}
+ paint(check)
+ }),fixLen)
+}
+function answer(key){
+ if(phase!=='answer')return
+ let now=performance.now();phase='gap';lock(true)
+ const ok=key===question.n,rt=Math.round(now-shown),dur=Math.round(masked-shown)
+ if(demo){page('<div class="k">试一张　·　不计成绩</div><h2>'+(ok?'答对了！':'刚才是 '+question.n+' 个点')+'</h2><p>你选择了 '+key+'，反应时为 '+rt+' 毫秒。正式测验中，只有练习阶段会告诉你正误。</p><div class="row"><button id="ret" class="cta">返回开始</button><button id="repeat">再试一次</button></div>');btn('ret',experiments);btn('repeat',()=>play(true));return}
+ let block=S.blocks[S.b],practice=block.s%2
+ blank=rand(800,1200)
+ S.log.push({...question,b:S.b,s:block.s,key,rt,dur,fixLen,blank,ok})
+ S.i++;let boundary=S.i===block.a.length
+ $('prog').style.width=S.i/block.a.length*100+'%';$('field').innerHTML=practice?'<h2 class="'+(ok?'':'bad')+'">'+(ok?'答对了，':'正确答案为 ')+question.n+' 筒</h2>':''
+ $('hint').textContent=practice?'你选择了 '+key+' 筒':''
+ if(boundary){S.b++;S.i=0}save()
+ after(()=>{if(boundary)return gate();if(S.mode&&!practice&&S.i%60===0)return gate();next()},blank)
+}
+function pause(){if(!phase)return;if(phase.startsWith('q'))return quickPause();if(demo)return home();gate()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&phase)pause()})
+window.addEventListener('keydown',e=>{if(!phase||e.repeat)return;if(e.key==='Escape')pause();else if(['6','7','8','9'].includes(e.key))(phase.startsWith('q')?quickAnswer:answer)(Number(e.key))})
+function ask(){
+ page('<div class="k">测验结束　/　回顾</div><h2>你注意到颜色分组变了吗？</h2><p>有些牌的点没有移动，但一部分点换了颜色。这可能让原来的 4＋4 变成 5＋3。</p><div class="row">'+['注意到了','没注意到','不确定'].map((x,i)=>'<button class="cta" id="a'+i+'">'+x+'</button>').join('')+'</div>')
+ for(let i=0;i<3;i++)btn('a'+i,()=>{S.notice=$('a'+i).textContent;save();tab=0;report()})
+}
+const mean=a=>{let c=a.filter(x=>x.ok);return c.length?c.reduce((s,x)=>s+x.rt,0)/c.length:null}
+const acc=a=>a.length?+(100*a.filter(x=>x.ok).length/a.length).toFixed(1)+'%':'—'
+const ms=x=>x===null?'—':Math.round(x)+' ms'
+const diff=(x,y)=>x==null||y==null?null:Math.round(x-y)
+const signed=x=>x==null?'—':(x>0?'+':'')+x
+function stats(s,g){
+ let a=S.log.filter(r=>r.s===s&&r.g===g),sets=[0,1,2].map(v=>a.filter(r=>r.v===v)),av=sets.map(mean)
+ return {a,sets,av,gi:diff(av[2],av[0]),ti:diff(av[1],av[0])}
+}
+function report(){
+ let a=S.log.filter(x=>x.s%2===0),last=stats(4,0),label=last.gi==null||last.ti==null?'最后一次测试中，至少一个版本没有答对的题目，无法完整比较。':'最后一次测试中，训练牌改分组比标准版'+change(last.gi)+'，改位置比标准版'+change(last.ti)+'。'
+ function change(n){return n===0?'用时相同':(n>0?'慢':'快')+Math.abs(n)+' 毫秒'}
+ page('<div class="k">'+(S.mode?'完整练习量':'缩短实验')+'　/　个人行为记录</div><h2>练熟之后，哪里变了？</h2><div class="data"><div><small>测验准确率</small><b>'+acc(a)+'</b></div><div><small>答对题平均用时</small><b>'+ms(mean(a))+'</b></div><div><small>测验次数</small><b>'+a.length+'</b></div></div><div class="notice">'+label+'</div><div class="tabs"><button id="tg">训练牌</button><button id="cg">对照牌</button></div><div id="summary"></div><p class="small">GI ＝ 改分组用时 − 标准版用时。TI ＝ 改位置用时 − 标准版用时。正值表示较慢。只计算答对的题，“—”表示没有可用数据。前测只测对照牌。</p><details><summary>各版本正确率与用时</summary><div id="more"></div></details><p>你对颜色变化的回答是“'+S.notice+'”。'+(S.mode?'':'缩短版每个测试条件仅有 4 次作答，结果容易受偶然误差影响。')+'判断时可留意 GI 是否回落、TI 是否增加。曲线交叉本身不能区分两个模型，单人的体验也无法验证研究假设。</p><div class="row"><button class="cta" id="download">导出逐题数据 CSV</button><button id="exit">返回首页</button></div>')
+ function draw(g){
+ tab=g;$('tg').className=g?'':'sel';$('cg').className=g?'sel':''
+ let stages=g?[0,2,4]:[2,4],tr='',more=''
+ for(let s of stages){
+ let d=stats(s,g),name=names[s]
+ tr+='<tr><td>'+name+'</td><td>'+acc(d.a)+'</td><td>'+signed(d.gi)+'</td><td>'+signed(d.ti)+'</td></tr>'
+ d.sets.forEach((v,i)=>more+='<tr><td>'+name+'</td><td>'+kind[i]+'</td><td>'+acc(v)+'</td><td>'+ms(d.av[i])+'</td></tr>')
+ }
+ $('summary').innerHTML='<div class="scroll"><table><tr><th>阶段</th><th>准确率</th><th>GI (ms)</th><th>TI (ms)</th></tr>'+tr+'</table></div>'
+ $('more').innerHTML='<div class="scroll"><table><tr><th>阶段</th><th>版本</th><th>准确率</th><th>平均用时</th></tr>'+more+'</table></div>'
+ }
+ draw(tab);btn('tg',()=>draw(0));btn('cg',()=>draw(1));btn('exit',home)
+ btn('download',()=>{let csv=['序号,模式,阶段,区段,牌组,版本,点数,选择,是否正确,反应时ms,显示时长ms,计划注视ms,计划间隔ms,颜色变化自述',...S.log.map((r,i)=>[i+1,S.mode?'完整':'课堂',names[r.s],r.b+1,groups[r.g],kind[r.v],r.n,r.key,+r.ok,r.rt,r.dur,r.fixLen,r.blank,S.notice].join(','))].join('\r\n')
+ let link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));link.download='认牌记录-'+Date.now()+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)})
+}
+let speed=1000,Q=null
+function home(){
+ stop();$('top').textContent='实验模式';btn('top',experiments)
+ screen('<div class="hero"><div><div class="k">课前小游戏　/　36 张牌</div><h1>一眼几筒？</h1><p>看一眼麻将牌，选出点数。牌一出现就能答，翻过去也可以慢慢想。</p><div class="fact">36 题连续挑战　·　约 1–2 分钟　·　不限答题时间</div><b>每张牌展示多久？</b><div id="speed"><button>0.75 秒</button><button>1 秒</button><button>1.5 秒</button></div><div class="row"><button class="cta" id="start">开始挑战</button><button id="try">先试一张</button></div><p class="small">点击屏幕选项，或按键盘数字 6、7、8、9。</p></div><div class="art"><div class="fan">'+card(6,0,0,true)+card(9,0,0,true)+card(8,0,0,true)+'</div><small>分组与模板　·　数量知觉</small></div></div><details class="foot"><summary>玩法与成绩说明</summary><p>六筒到九筒各出现 9 次。标准牌、改位置和改分组各 12 题，随机穿插。只看点数，不需要判断是哪种改动。答完会显示正误和连对数，随后自动翻出下一张。</p><p>反应时从牌面出现算到作答，只统计正确题。切换应用时自动暂停，未作答的牌会重新展示。每台设备独立计分，结束后可以和同学比较，成绩不会上传。</p><p>本模式仅用于课前互动。右上角的实验模式仍按 250 毫秒呈现牌面，并提供练习、对照、分阶段测验和数据导出。</p></details>')
+ function pick(k){speed=k;Array.from($('speed').children).forEach((b,i)=>{b.className=[750,1000,1500][i]===k?'sel':'';b.setAttribute('aria-pressed',b.className==='sel')})}
+ Array.from($('speed').children).forEach((b,i)=>b.onclick=()=>pick([750,1000,1500][i]));pick(speed)
+ btn('start',()=>quickStart(false));btn('try',()=>quickStart(true))
+}
+function quickDeck(){
+ const all=[]
+ for(let r=0;r<3;r++){
+  let batch=[]
+  for(let n=6;n<=9;n++)for(let v=0;v<3;v++)batch.push({n,g:0,v})
+  mix(batch)
+  if(all.length&&batch[0].n===all[all.length-1].n)batch.push(batch.shift())
+  all.push(...batch)
+ }
+ return all
+}
+function quickStart(trial){
+ Q={trial,deck:trial?[{n:6+Math.floor(Math.random()*4),v:0,g:0}]:quickDeck(),log:[],streak:0,best:0}
+ quickPlay()
+}
+function quickPlay(){
+ stop()
+ screen('<div class="play"><div><div class="row"><b id="counter"></b><span id="score" class="tally push"></span><button id="halt">暂停</button></div><div class="track"><div id="prog"></div></div></div><div class="field" id="field"><h2>准备好了吗？</h2></div><div><div class="hint quickHint" id="hint">看到牌就能答</div><div class="keys">'+[6,7,8,9].map(n=>'<button disabled class="cta">'+n+'</button>').join('')+'</div></div></div>',true)
+ btn('halt',pause)
+ for(let b of document.querySelectorAll('.keys button')){
+  b.onpointerdown=e=>{if(e.isPrimary&&e.button===0){e.preventDefault();quickAnswer(+b.textContent)}}
+  b.onclick=e=>{if(e.detail===0)quickAnswer(+b.textContent)}
+ }
+ phase='qReady';$('counter').textContent=Q.trial?'试一张':'一眼几筒？';after(quickNext,1000)
+}
+function quickNext(){
+ phase='qFix';lock(true);let i=Q.log.length
+ $('counter').textContent=Q.trial?'试一张':'第 '+(i+1)+' / 36 题'
+ $('score').textContent=Q.trial?'不计成绩':'已答对 '+Q.log.filter(r=>r.ok).length+' 题'
+ $('prog').style.width=i/Q.deck.length*100+'%'
+ $('field').innerHTML='<div class="cross">+</div>';$('hint').textContent='注视中央';$('hint').className='hint quickHint'
+ question=Q.deck[i]
+ const html=card(question.n,0,question.v)
+ after(()=>paint(now=>{
+  $('field').innerHTML=html;$('hint').textContent='一共几个点？';phase='qFace';shown=now;lock(false)
+  after(()=>{if(phase!=='qFace')return;phase='qBack';$('field').innerHTML='<div class="card cover"></div>';$('hint').textContent='刚才是几筒？'},speed)
+ }),430)
+}
+function quickAnswer(key){
+ if(!['qFace','qBack'].includes(phase))return
+ const rt=Math.round(performance.now()-shown),ok=key===question.n
+ clearTimeout(timer);phase='qGap';lock(true)
+ Q.log.push({...question,key,ok,rt});Q.streak=ok?Q.streak+1:0;Q.best=Math.max(Q.best,Q.streak)
+ $('prog').style.width=100*Q.log.length/Q.deck.length+'%'
+ $('score').textContent=Q.trial?'不计成绩':'已答对 '+Q.log.filter(r=>r.ok).length+' 题'
+ $('field').innerHTML='<div class="center"><h2 class="'+(ok?'correct':'bad')+'">'+(ok?'答对了！':'是 '+question.n+' 筒')+'</h2><div class="streak">'+(ok?rt+' 毫秒':'你选了 '+key+' 筒')+'</div></div>'
+ $('hint').textContent=Q.trial?'试答不计入成绩':ok?Q.streak+' 连对':'下一张继续'
+ after(()=>Q.log.length===Q.deck.length?quickResult():quickNext(),ok?780:1120)
+}
+function quickPause(){
+ if(Q.log.length===Q.deck.length)return quickResult()
+ page('<div class="k">游戏已暂停</div><h2>已完成 '+Q.log.length+' / '+Q.deck.length+' 题</h2><p>下一张将从头展示。返回首页将结束这轮挑战。</p><div class="row"><button class="cta" id="continue">继续挑战</button><button id="leave">返回首页</button></div>')
+ btn('continue',quickPlay);btn('leave',home)
+}
+function quickResult(){
+ const a=Q.log,h=a.filter(r=>r.ok).length
+ if(Q.trial){page('<div class="k">试一张　/　不计成绩</div><h2>刚才是 '+a[0].n+' 筒</h2><p>你选了 '+a[0].key+' 筒，用时 '+a[0].rt+' 毫秒。正式挑战会连续展示 36 张牌。</p><div class="row"><button class="cta" id="go36">开始挑战</button><button id="exitQ">调整速度</button></div>');btn('go36',()=>quickStart(false));btn('exitQ',home);return}
+ let sets=kind.map((_,i)=>a.filter(r=>r.v===i))
+ let t=sets.map(mean),d=t.slice(1).map(v=>diff(v,t[0]))
+ const describe=v=>v===null?'没有足够的正确作答':v===0?'用时相同':(v>0?'慢 ':'快 ')+Math.abs(v)+' 毫秒'
+ page('<div class="k">挑战完成　/　每张 '+speed/1000+' 秒</div><h2>36 张牌，你认对了 '+h+' 张</h2><div class="data"><div><small>准确率</small><b>'+acc(a)+'</b></div><div><small>答对题平均用时</small><b>'+ms(mean(a))+'</b></div><div><small>最长连对</small><b>'+Q.best+'</b></div></div><div class="panel"><h3>哪种变化更容易让你迟疑？</h3><div class="resultcards">'+sets.map((set,i)=>'<div>'+card(8,0,i)+'<strong>'+kind[i]+'</strong><small>'+set.filter(r=>r.ok).length+' / 12 正确</small><br><b>'+ms(t[i])+'</b></div>').join('')+'</div></div><div class="notice">与标准牌相比，改位置'+describe(d[0])+'，改分组'+describe(d[1])+ '。</div><p class="small">上图用八筒举例，成绩包含六筒至九筒。只统计答对题的反应时，“—”表示没有答对。想一想，你刚才是把点分成小组再相加，还是直接认出了整张牌？</p><div class="row actions"><button class="cta" id="replay">再玩一次</button><button id="leave">返回首页</button></div>')
+ btn('replay',()=>quickStart(false));btn('leave',home)
+}
+home()
+</script></body></html>
